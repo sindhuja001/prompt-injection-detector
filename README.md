@@ -1,6 +1,6 @@
 
 # Prompt Injection Detector
-
+![Tests](https://github.com/sindhuja001/prompt-injection-detector/actions/workflows/tests.yml/badge.svg)
 An AI security project designed to detect and identify adversarial prompt injection attempts targeting Large Language Models (LLMs).
 
 ## Features
