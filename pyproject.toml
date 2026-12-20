@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-injection-detector"
+version = "0.1.0"
+description = "Detects and blocks adversarial prompts targeting LLMs: jailbreaks, injections, exfiltration."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+injection-detector = "injection_detector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["injection_detector*"]
